@@ -1,0 +1,4 @@
+seed,difficulty,planner,instruction,success,path_efficiency,instruction_adherence,collisions,predicted_path_length,optimal_path_length,referenced_landmarks
+1,moderate,rule-based,"From the launch point, move east until you line up with the parking lot, then shift south and finish near the helipad.",True,1.0,1.0,0,11,11,"parking lot, helipad"
+2,moderate,rule-based,"From the launch point, move east until you line up with the tower, then shift north and finish near the parking lot.",True,0.57,0.5,0,15,9,"tower, parking lot"
+3,moderate,rule-based,"From the launch point, move east until you line up with the fence, then shift south and finish near the pond.",True,0.8,0.5,0,11,9,"fence, pond"

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+.streamlit/
+Recording*.mp4
