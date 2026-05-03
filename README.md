@@ -2,6 +2,14 @@
 
 A capstone project that simulates **two-drone cooperative rescue search** on a campus environment. Two rescue drones launch from opposite bases, use **nadir camera views** to search for a hidden target, optionally use **language hints** such as `near Maxcy Hall` or `south side of campus`, and hand off final response to the best-positioned drone after detection.
 
+## Demo Media
+
+### App Overview
+
+![App overview demo](assets/media/app-overview.gif)
+
+### Search Comparison
+
 ![Search comparison demo](assets/media/search-comparison.gif)
 
 ## Project Overview
@@ -68,12 +76,19 @@ uav_vln_capstone/
 |  |- images/
 |  `- media/
 `- src/
+   |- __init__.py
+   |- altitude.py
+   |- benchmark.py
    |- camera.py
+   |- delivery.py
+   |- heights.py
    |- navigation.py
+   |- planner.py
    |- rendering.py
    |- scene.py
+   |- schemas.py
    |- swarm.py
-   `- ...
+   `- visual_styles.py
 ```
 
 ## Main Files
